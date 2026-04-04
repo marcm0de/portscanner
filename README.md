@@ -1,36 +1,51 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# PortScanner 🔍
+
+A browser-based port scanner and network security tool. Scan hosts for open ports, view security recommendations, and export results — all from a clean, modern interface.
+
+![Next.js](https://img.shields.io/badge/Next.js-16-black?logo=next.js)
+![TypeScript](https://img.shields.io/badge/TypeScript-5-blue?logo=typescript)
+![Tailwind CSS](https://img.shields.io/badge/Tailwind-4-06B6D4?logo=tailwindcss)
+
+## Features
+
+- **Port Scanner** — Scan a host for common ports or custom port ranges
+- **Visual Port Map** — Color-coded grid showing open, closed, and filtered ports
+- **Security Panel** — Get security recommendations based on scan results
+- **Common Port Reference** — Built-in reference table for well-known ports and services
+- **Export Results** — Export scan results for documentation
+- **Scan History** — Track previous scans with timestamps
+- **Dark/Light Mode** — Toggle between themes
+- **Responsive UI** — Works on desktop and mobile
+
+## Screenshot
+
+<!-- Add a screenshot here -->
+![PortScanner Screenshot](screenshot.png)
 
 ## Getting Started
 
-First, run the development server:
-
 ```bash
+git clone https://github.com/marcm0de/portscanner.git
+cd portscanner
+npm install
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+Open [http://localhost:3000](http://localhost:3000).
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+## Tech Stack
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+- [Next.js 16](https://nextjs.org/) (App Router)
+- [TypeScript](https://www.typescriptlang.org/)
+- [Tailwind CSS v4](https://tailwindcss.com/)
+- [Zustand](https://zustand-demo.pmnd.rs/) (State Management + Persistence)
+- [Framer Motion](https://www.framer.com/motion/) (Animations)
+- [Lucide React](https://lucide.dev/) (Icons)
 
-## Learn More
+## ⚠️ Disclaimer
 
-To learn more about Next.js, take a look at the following resources:
+This tool is for educational and authorized testing purposes only. Only scan hosts you own or have explicit permission to test. Unauthorized port scanning may violate laws and terms of service.
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+## License
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
-
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+[MIT](LICENSE)
